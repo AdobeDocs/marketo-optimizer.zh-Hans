@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1440'
 ht-degree: 0%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 0%
 _Content Personalization_&#x200B;技能可将电子邮件转换为基于角色、基于数据的变体，因此您不必为每个受众构建单独的电子邮件。 该技能不是在活动后发送一条消息，而是将受众解析为[派生角色](../audiences/personas.md)同类群组，显示洞察并生成个性化的变体。 每个变体都会另存为一封电子邮件中的条件内容，因此在历程发送时，每个人都会自动收到与其角色匹配的版本。
 
 * **技能** - `content-personalization`
-* **调用** — 从[聊天界面](./chat-interface.md)描述新电子邮件的目标受众，或从程序树[&#128279;](../marketing/email-channel.md#personalize-analyze)中的电子邮件草稿的&#x200B;_更多_&#x200B;菜单中选择&#x200B;**[!UICONTROL 个性化电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 分析电子邮件]**
+* **调用** — 从[聊天界面](./chat-interface.md)描述新电子邮件的目标受众，或从程序树](../marketing/email-channel.md#personalize-analyze)中的[电子邮件草稿的&#x200B;_更多_&#x200B;菜单中选择&#x200B;**[!UICONTROL 个性化电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 分析电子邮件]**
 * **从**&#x200B;读取/写入 — [!DNL Marketo Optimizer]
 
 ## 重要概念 {#key-concepts}
@@ -63,7 +63,7 @@ _Content Personalization_&#x200B;技能可将电子邮件转换为基于角色�
 
    上传内容摘要，或以自然语言描述您想要的内容。
 
-1. **从您的[模板](../content/templates.md)库中选择模板**。
+1. 从您的[template](../content/templates.md)库中&#x200B;**Select模板**。
 
 1. **审阅草稿。**
 
@@ -83,9 +83,9 @@ _Content Personalization_&#x200B;技能可将电子邮件转换为基于角色�
 
    然后[!DNL Coworker]检索每个已解析角色同类群组的见解。
 
-1. **选择要个性化的部分**，如主题行或正文部分，并查看生成的变体。
+1. **Select要个性化的部分**，如主题行或正文部分，并查看生成的变体。
 
-   如果变体不适合，则重新生成变体。 角色同类群组的数量不是固定的。 这取决于您的目标组和数据。
+   如果变体不合适，请重新生成变体。 角色同类群组的数量不是固定的。 这取决于您的目标组和数据。
 
 1. **保存电子邮件**。
 
@@ -111,7 +111,7 @@ _分析_&#x200B;工具仅适用于草稿电子邮件。 电子邮件发布后，
 
 1. [!DNL Coworker]询问下一步要做什么，包括&#x200B;**[!UICONTROL 查看逐节审核]**&#x200B;和&#x200B;**[!UICONTROL 个性化此电子邮件]**。
 
-1. 选择&#x200B;**[!UICONTROL 查看逐节审核]**&#x200B;以打开&#x200B;**_电子邮件分析_**&#x200B;视图，其中包含角色选择器和每个部分的特定建议。
+1. Select **[!UICONTROL 查看逐节审核]**&#x200B;以打开&#x200B;**_电子邮件分析_**&#x200B;视图，其中包含角色选择器和每个部分的特定建议。
 
    每个部分显示推荐的更改数，每个角色显示推荐计数，如`4 recommendations for SVP/VP`。 您也可以在聊天中输入&#x200B;_个性化_，直接应用推荐。
 
@@ -123,7 +123,7 @@ _分析_&#x200B;工具仅适用于草稿电子邮件。 电子邮件发布后，
 
 ## 将现有电子邮件个性化 {#personalize-existing-email}
 
-从程序树中草稿电子邮件的&#x200B;_更多_&#x200B;菜单中选择&#x200B;**[!UICONTROL 个性化电子邮件]**，或继续进行[电子邮件审核](#analyze-existing-email)，以个性化您已经构建的电子邮件。
+Select **[!UICONTROL 通过程序树中草稿电子邮件的&#x200B;_更多_菜单对电子邮件]**&#x200B;进行个性化设置，或继续执行[电子邮件审核](#analyze-existing-email)，对已生成的电子邮件进行个性化设置。
 
 1. **查看已解析的角色同类群组。**
 
@@ -131,13 +131,13 @@ _分析_&#x200B;工具仅适用于草稿电子邮件。 电子邮件发布后，
 
    如果您是通过电子邮件审核到达此步骤的，则[!DNL Coworker]将直接从审核见解继续。
 
-1. **选择要在电子邮件预览中个性化的部分**，如主题行和特定内容部分，然后进行确认。
+1. **在电子邮件预览中Select要个性化的部分**，如主题行和特定内容部分，并进行确认。
 
 1. **查看生成的变体。**
 
-   不同行业也可能不同，例如医疗保健与金融服务领域的CXO。 [!DNL Coworker]显示&#x200B;**[!UICONTROL 个性化变体]**&#x200B;网格，每个角色同类群组一张卡片，主题行、标题、正文和&#x200B;**[!UICONTROL 预览]**&#x200B;选项。
+   不同行业也可能存在不同的变体，例如，医疗保健与金融服务领域的CXO。 [!DNL Coworker]显示&#x200B;**[!UICONTROL 个性化变体]**&#x200B;网格，每个角色同类群组一张卡片，主题行、标题、正文和&#x200B;**[!UICONTROL 预览]**&#x200B;选项。
 
-   选择信息卡上的&#x200B;_信息_&#x200B;图标可查看该变体的insight（它所基于的角色以及通知该变体的参与insight），并根据需要重新生成变体。
+   Select卡片上的&#x200B;_信息_&#x200B;图标以查看该变体的insight（它所基于的角色以及通知该角色的参与insight），并根据需要重新生成变体。
 
    您可以按角色筛选网格。
 
@@ -151,11 +151,35 @@ _分析_&#x200B;工具仅适用于草稿电子邮件。 电子邮件发布后，
 
 无论您从哪个流程开始，个性化都会生成一个存储在AI库中的&#x200B;_AI个性化电子邮件_。 该电子邮件包含[条件内容](../content/conditional-content.md)个由角色键入的块。 若要编辑节，请在[可视化设计空间](../content/email-authoring.md)中打开它，并预览每个角色键控块的解析方式，请使用&#x200B;**[!UICONTROL 模拟内容]**。
 
-要在历程中使用电子邮件，请添加[发送电子邮件节点](../marketing/action-nodes.md)并选择&#x200B;**[!UICONTROL 使用AI个性化电子邮件]**。
+该系统将AI个性化电子邮件添加到历程的方式不同于来自程序树的电子邮件。 您可以从&#x200B;_发送电子邮件_&#x200B;节点内的AI库中选择它，设置渠道配置，并在发布历程时发布它。
 
-![执行操作 — 发送电子邮件 — 使用AI个性化电子邮件](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. 在历程画布中，选择或添加&#x200B;[_执行操作_&#x200B;节点](../marketing/action-nodes.md#add-an-action-node)并将&#x200B;**[!UICONTROL Select操作]**&#x200B;设置为&#x200B;**[!UICONTROL 发送电子邮件]**。
 
-然后选择保存的电子邮件。 照常将您的配置和业务规则应用到节点。
+1. 在&#x200B;_[!UICONTROL 电子邮件源]_&#x200B;下，选择&#x200B;**[!UICONTROL 使用人工智能个性化电子邮件]**，然后单击&#x200B;**[!UICONTROL Select电子邮件]**。
+
+   ![执行操作 — 发送电子邮件 — 使用AI个性化电子邮件](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. 在&#x200B;_[!UICONTROL Select人工智能生成的电子邮件]_&#x200B;对话框中，选中所需电子邮件的复选框，然后单击&#x200B;**[!UICONTROL Select]**。
+
+   该对话框列出了保存在AI库中的电子邮件。
+
+   ![SelectAI生成的电子邮件对话框](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. 在节点属性中，单击&#x200B;**[!UICONTROL 编辑电子邮件]**。
+
+   节点现在显示电子邮件名称，并且电子邮件以红色图标显示在程序树的历程下，因为尚未发布该电子邮件。
+
+1. 在&#x200B;**[!UICONTROL 操作]**&#x200B;选项卡中，选择&#x200B;**[!UICONTROL 电子邮件渠道配置]**。
+
+   发布历程之前需要此配置。
+
+   ![包含电子邮件渠道配置和程序树中历程下未发布的电子邮件的“操作”选项卡](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. 返回历程并[发布它](../marketing/person-journeys.md#publish)。
+
+发布历程时，将随该历程发布人工智能个性化电子邮件，并且程序树中的历程下的图标将从红色更改为绿色。 如果图标未立即更改，请刷新程序树。
+
+历程发布后显示![绿色电子邮件图标](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## 运行时行为 {#run-time-behavior}
 
