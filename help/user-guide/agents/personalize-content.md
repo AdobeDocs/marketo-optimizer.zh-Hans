@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -30,7 +30,7 @@ ht-degree: 0%
 _Content Personalization_&#x200B;技能可将电子邮件转换为基于角色、基于数据的变体，因此您不必为每个受众构建单独的电子邮件。 该技能不是在活动后发送一条消息，而是将受众解析为[派生角色](../audiences/personas.md)同类群组，显示洞察并生成个性化的变体。 每个变体都会另存为一封电子邮件中的条件内容，因此在历程发送时，每个人都会自动收到与其角色匹配的版本。
 
 * **技能** - `content-personalization`
-* **调用** — 从[聊天界面](./chat-interface.md)描述新电子邮件的目标受众，或从程序树[&#128279;](../marketing/email-channel.md#personalize-analyze)中的电子邮件草稿的&#x200B;_更多_&#x200B;菜单中选择&#x200B;**[!UICONTROL 个性化电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 分析电子邮件]**
+* **调用** — 从[聊天界面](./chat-interface.md)描述新电子邮件的目标受众，或从程序树](../marketing/email-channel.md#personalize-analyze)中的[电子邮件草稿的&#x200B;_更多_&#x200B;菜单中选择&#x200B;**[!UICONTROL 个性化电子邮件]**&#x200B;或&#x200B;**[!UICONTROL 分析电子邮件]**
 * **从**&#x200B;读取/写入 — [!DNL Marketo Optimizer]
 
 ## 重要概念 {#key-concepts}
@@ -147,7 +147,7 @@ Select **[!UICONTROL 通过程序树中草稿电子邮件的&#x200B;_更多_菜�
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## 已保存输出并在历程中使用 {#saved-output}
+## 在历程中使用保存的输出 {#saved-output}
 
 无论您从哪个流程开始，个性化都会生成一个存储在AI库中的&#x200B;_AI个性化电子邮件_。 该电子邮件包含[条件内容](../content/conditional-content.md)个由角色键入的块。 若要编辑节，请在[可视化设计空间](../content/email-authoring.md)中打开它，并预览每个角色键控块的解析方式，请使用&#x200B;**[!UICONTROL 模拟内容]**。
 
