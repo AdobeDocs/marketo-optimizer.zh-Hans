@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8c2e4b17decc42fe5efe36f5bd50ebceacb5d8a1
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '2734'
+source-wordcount: '2830'
 ht-degree: 4%
 ---
 # 创建电子邮件并将它们添加到历程
 
-[!DNL Adobe Marketo Optimizer]为B2B营销人员提供了现代的企业级电子邮件创作和投放体验，因此您可以从项目和历程创建、发布和发送电子邮件。
+[!DNL Adobe Marketo Optimizer]为B2B营销人员提供现代的企业级电子邮件创作和投放体验，因此您可以从项目和历程创建、发布和发送电子邮件。
 
 电子邮件是独立的资产，因此您无需历程即可创建电子邮件。 [在程序或程序的一个文件夹中创建电子邮件](#create-email-from-programs)，在程序准备就绪时[发布它](#publish-email)，然后[从该程序的任何历程中发送它](#add-email-from-journey)。
 
@@ -54,7 +54,7 @@ ht-degree: 4%
 | 重复 | 是 | 是 | 否 |
 | 重命名 | 是 | 否 | 不会。 选择副本时，请为其命名。 |
 | 删除 | 是 | 否 | 不会。 请改为删除&#x200B;_发送电子邮件_&#x200B;节点。 |
-| 在历程中选择 | 否 | 是 | 不适用 |
+| 历程中的Select | 否 | 是 | 不适用 |
 
 ## 先决条件 {#before-you-begin}
 
@@ -144,7 +144,7 @@ ht-degree: 4%
 
    * **[!UICONTROL 父项]** — （必需）保存电子邮件的程序或文件夹。 它会设置为您启动的程序，您可以将其更改为其他程序或程序的文件夹之一。
 
-   * **[!UICONTROL 电子邮件类型]** — 选择&#x200B;**[!UICONTROL 营销]**&#x200B;或&#x200B;**[!UICONTROL 事务性]**（请参阅[电子邮件类型](#email-types)）。
+   * **[!UICONTROL 电子邮件类型]** - Select **[!UICONTROL 营销]**&#x200B;或&#x200B;**[!UICONTROL 事务性]**（请参阅[电子邮件类型](#email-types)）。
 
    * **[!UICONTROL 名称]** — （必需）输入在程序树中标识电子邮件的名称。
 
@@ -168,9 +168,9 @@ ht-degree: 4%
 
    ![电子邮件属性选项卡](./assets/email-properties-tab.png){width="800" zoomable="yes"}
 
-1. 选择&#x200B;**[!UICONTROL 操作]**&#x200B;选项卡并完成电子邮件的功能设置：
+1. Select **[!UICONTROL 操作]**&#x200B;选项卡，并完成电子邮件的功能设置：
 
-   * **[!UICONTROL 电子邮件]** — 选择或创建要使用的&#x200B;**[!UICONTROL 电子邮件渠道配置]**。
+   * **[!UICONTROL 电子邮件]** - Select或创建要使用的&#x200B;**[!UICONTROL 电子邮件渠道配置]**。
 
      这是一组可重复使用的电子邮件投放设置，用于定义发件人身份、回复地址、子域、IP池、电子邮件类型（营销或事务性）以及跟踪。 单击&#x200B;_查看_&#x200B;图标以查看所选配置的设置。
 
@@ -180,7 +180,7 @@ ht-degree: 4%
 
      有关业务规则以及如何定义和激活渠道通信的规则集的详细信息，请参阅&#x200B;[_业务规则_](../admin/business-rules.md)。
 
-   * **[!UICONTROL 操作跟踪]** — 选中要跟踪电子邮件的操作的复选框。
+   * **[!UICONTROL 操作跟踪]** - Select中提供了要跟踪电子邮件的操作的复选框。
 
    ![电子邮件渠道 — “操作”选项卡](./assets/email-channel-actions-tab.png){width="600" zoomable="yes"}
 
@@ -196,13 +196,13 @@ ht-degree: 4%
 
    单击&#x200B;_个性化_&#x200B;图标（![个性化图标](../assets/do-not-localize/icon-personalize.svg)）以在字段中使用个性化令牌。
 
-1. （可选）选中&#x200B;**[!UICONTROL 优化HTML大小]**&#x200B;复选框以在发布过程中减小电子邮件HTML的大小。
+1. （可选）Select的&#x200B;**[!UICONTROL 优化HTML大小]**&#x200B;复选框可在发布过程中减小电子邮件HTML的大小。
 
    这有助于防止在 Gmail 等客户端中出现电子邮件被截断的情况。 Gmail 会截断超过 100 KB 的邮件。 有关详细信息，请参阅&#x200B;[_优化电子邮件HTML大小_](#optimize-html-size)。
 
 1. 单击&#x200B;**[!UICONTROL 编辑电子邮件正文]**&#x200B;以访问可视化设计工具并开始[生成您的内容](../content/email-authoring.md)。
 
-   或者，您可以单击&#x200B;**[!UICONTROL 代码编辑器]**，以纯HTML对您自己的内容进行编码。 如果您已有HTML可重复用于电子邮件设计，则可以将其复制并粘贴到编辑器中。
+   或者，您可以单击&#x200B;**[!UICONTROL 代码编辑器]**，以纯HTML对您自己的内容进行编码。 如果您现有HTML可重复用于电子邮件设计，则可以将其插入到编辑器中。
 
 ### 检查警报 {#alerts}
 
@@ -289,31 +289,40 @@ ht-degree: 4%
 
 要发送电子邮件，请将其添加到同一程序中的历程。 当您选择电子邮件时，[!DNL Marketo Optimizer]会为该历程制作一份电子邮件副本，并自动发布该副本。 电子邮件来自程序树，因此[首先创建和发布电子邮件](#create-email-from-programs)。
 
-您可以在多个历程中使用同一电子邮件。 每次选择它时，都会为该历程创建一个单独的副本，您可以为每个副本指定一个唯一的名称。
+您可以在多个历程中使用同一电子邮件。 每次选择它时，都会为该历程创建一个单独的副本，您可以为每个副本分配唯一的名称。
 
-### 为“发送电子邮件”操作选择电子邮件 {#select-email-in-journey}
+### Select发送电子邮件操作的电子邮件 {#select-email-in-journey}
 
 1. 打开历程，然后选择或添加&#x200B;[_执行操作_&#x200B;节点](action-nodes.md#add-an-action-node)。
 
-1. 在&#x200B;_[!UICONTROL 选择操作]_&#x200B;中，选择&#x200B;**[!UICONTROL 发送电子邮件]**。
+1. 在&#x200B;_[!UICONTROL Select操作]_&#x200B;中，选择&#x200B;**[!UICONTROL 发送电子邮件]**。
 
 1. 在&#x200B;_[!UICONTROL 电子邮件源]_&#x200B;下，选择下列选项之一：
 
    * **[!UICONTROL 从程序树中选择电子邮件]** — 选择此选项可使用历程的程序或其文件夹中发布的电子邮件。
 
-   * **[!UICONTROL 使用AI个性化电子邮件]** — 选择此选项可使用AI生成的电子邮件。 这些电子邮件已得到优化，以便AI辅助收件箱客户将其摘要和答案加入您的优惠和行动号召中。
+   * **[!UICONTROL 使用AI个性化电子邮件]** — 选择此选项可使用AI生成的电子邮件。 电子邮件将基于角色的变体捆绑为条件内容，因此每个收件人都会在历程发送时自动接收与其角色匹配的版本。
+
+   在历程中，两个电子邮件源的工作方式不同：
+
+   | | 程序树中的电子邮件 | AI个性化电子邮件 |
+   | --- | --- | --- |
+   | 选择 | _[!UICONTROL Select电子邮件]_&#x200B;对话框，其中列出了程序及其文件夹中已发布的电子邮件 | _[!UICONTROL SelectAI生成的电子邮件]_&#x200B;对话框，其中列出保存在AI库中的电子邮件 |
+   | 渠道配置 | 在所选电子邮件中定义 | 单击&#x200B;**[!UICONTROL 编辑电子邮件]**&#x200B;后，在&#x200B;**[!UICONTROL 操作]**&#x200B;选项卡上选定 |
+   | 发布 | 选择之后 | 发布历程时 |
+   | 正在编辑 | 只读 | 在发布历程之前，可使用&#x200B;**[!UICONTROL 编辑电子邮件]**&#x200B;进行编辑 |
 
    ![执行操作 — 电子邮件源](./assets/person-action-node-email-source.png){width="600"}
 
    在选择电子邮件之前，该节点显示空白的电子邮件名称。
 
-1. 单击&#x200B;**[!UICONTROL 选择电子邮件]**。
+1. 单击&#x200B;**[!UICONTROL Select电子邮件]**。
 
-   * **_程序树电子邮件:_**&#x200B;在&#x200B;_[!UICONTROL 选择电子邮件]_&#x200B;对话框中，查找并选择电子邮件。
+   * **_程序树电子邮件:_**&#x200B;在&#x200B;_[!UICONTROL Select电子邮件]_&#x200B;对话框中，查找并选择该电子邮件。
 
-     如果需要，请使用&#x200B;**[!UICONTROL 搜索电子邮件]**&#x200B;进行筛选。 在列表中选择要预览的电子邮件并检查主题行。
+     如果需要，请使用&#x200B;**[!UICONTROL 搜索电子邮件]**&#x200B;进行筛选。 Select列表中的电子邮件，用于预览并检查主题行。
 
-     ![选择电子邮件对话框](./assets/email-select-dialog.png){width="600" zoomable="yes"}
+     ![Select电子邮件对话框](./assets/email-select-dialog.png){width="600" zoomable="yes"}
 
      >[!NOTE]
      >
@@ -323,13 +332,13 @@ ht-degree: 4%
 
      它默认为原始名称，后跟`_copy`。 将其重命名为历程上下文中合理的名称。
 
-   * **_AI个性化电子邮件:_**&#x200B;在&#x200B;_[!UICONTROL 选择AI生成的电子邮件]_&#x200B;对话框中，查找并选择个性化电子邮件。
+   * **_AI个性化电子邮件:_**&#x200B;在&#x200B;_[!UICONTROL Select中，AI生成的电子邮件]_&#x200B;对话框中，查找并选择个性化电子邮件。
 
-     从列表中选择个性化电子邮件。 该对话框列出了存储在AI库中的&#x200B;_AI个性化电子邮件_。 有关更多信息，请参阅按角色个性化电子邮件内容。
+     Select列表中的个性化电子邮件。 该对话框列出了存储在AI库中的&#x200B;_AI个性化电子邮件_。 要完成电子邮件的设置，包括其渠道配置，请参阅[已保存输出并在历程中使用](../agents/personalize-content.md#saved-output)。
 
-     ![选择AI生成的电子邮件对话框](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+     ![SelectAI生成的电子邮件对话框](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
-1. 单击&#x200B;**[!UICONTROL 选择]**。
+1. 单击&#x200B;**[!UICONTROL Select]**。
 
 ### 历程电子邮件副本 {#journey-copy}
 
