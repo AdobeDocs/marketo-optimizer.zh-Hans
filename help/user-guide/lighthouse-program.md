@@ -3,9 +3,9 @@ title: Marketo Optimizer Lighthouse计划
 description: 了解Adobe Marketo Optimizer Lighthouse项目的资格、访问权限、权利和条款。
 index: false
 hide: true
-source-git-commit: 8ba4f440c4ff84e63763543227ca1842450cc1a7
+source-git-commit: 848af151a9f1069cd314ba16ed920b5c11e91a53
 workflow-type: tm+mt
-source-wordcount: '700'
+source-wordcount: '777'
 ht-degree: 2%
 ---
 # [!DNL Marketo Optimizer] Lighthouse计划
@@ -22,7 +22,7 @@ ht-degree: 2%
 
 在计划期间，参与者将获得：
 
-* 在自己的[!DNL Marketo Engage]环境中访问[!DNL Adobe Marketo Optimizer]。
+* 在自己的[!DNL Marketo Engage]环境中访问[!DNL Marketo Optimizer]。
 * 每周与Adobe团队的办公时间。
 * 包含指导和最新信息的方案通信。
 
@@ -30,12 +30,20 @@ ht-degree: 2%
 
 ### 计划权利 {#program-entitlements}
 
+以下权利仅适用于Lighthouse方案。
+
 | 项目 | 分配 |
 | --- | --- |
-| AI积分 | 500,000 |
+| [!DNL Marketo Optimizer]中[!DNL Coworker]的AI积分 | 500,000 |
 | 资源创建 | 每个类别最多有25个独特资产，但电子邮件除外（最多50个） |
 | 功能 | 产品中包含的所有功能 |
 | 项目持续时间 | 90 天 |
+
+>[!IMPORTANT]
+>
+>此计划中的AI积分仅适用于Lighthouse计划期间[!DNL Marketo Optimizer]内的[!DNL Coworker]使用情况。
+>
+>Lighthouse项目参与率不包括或暗示有权获得[!DNL CX Enterprise]个AI积分或[!DNL CX Enterprise Coworker]个积分。
 
 资源创建限制适用于以下类别：
 
@@ -118,6 +126,10 @@ Adobe通过邀请和入门说明直接联系符合条件的客户。 如果您�
 **这要价吗？**
 
 无需购买即可参与。 在计划需要付费许可证后继续访问。
+
+**Lighthouse计划是否包括[!DNL CX Enterprise]人工智能积分？**
+
+不会。 此程序仅包括[!DNL Marketo Optimizer]中[!DNL Coworker]的AI积分，以供在Lighthouse程序期间使用。 参与率不包括或暗示有权获得[!DNL CX Enterprise]个AI积分或[!DNL CX Enterprise Coworker]个积分。 查看[项目授权](#program-entitlements)。
 
 **我应联系谁来提出问题？**
 
